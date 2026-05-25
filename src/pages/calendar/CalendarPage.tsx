@@ -3,15 +3,9 @@ import dayGridPlugin from '@fullcalendar/daygrid';
 import timeGridPlugin from '@fullcalendar/timegrid';
 import interactionPlugin from '@fullcalendar/interaction';
 import { Link } from "react-router-dom";
-// import {EventInput} from '@fullcalendar/core';
 import React, { useState } from 'react';
 import { Dialog } from '@headlessui/react'
-// import { Search, Filter, MapPin } from 'lucide-react';
-// import { Input } from '../../components/ui/Input';
 import { Card, CardHeader, CardBody } from '../../components/ui/Card';
-// import { Badge } from '../../components/ui/Badge';
-// import { InvestorCard } from '../../components/investor/InvestorCard';
-// import { investors } from '../../data/users';
 import { Avatar } from '../../components/ui/Avatar';
 
 import{
@@ -142,11 +136,10 @@ const removeMeeting = (id:string) => {
       setMeetingConfirm((prev) => prev.filter((meetingId) => meetingId != id ));
 }
 
-// const cardClick = meetingConfirm.includes();
 return(
     <>
+    
         <div className="grid   grid-cols-1 lg:grid-cols-[2fr_1fr]  gap-6">
-
     <FullCalendar
         plugins={[dayGridPlugin,timeGridPlugin,interactionPlugin]}
         initialView='dayGridMonth'
@@ -164,6 +157,7 @@ return(
         }     
         
     />            
+ 
                 {/* Meeting Detail bar */}
                 <div className="space-y-6">
                   <Card>
@@ -196,8 +190,6 @@ return(
                        <button className='flex gap-2 items-center mt-12 bg-gray-200 p-3 rounded-lg'> <Edit2Icon size={18} /> Edit meeting</button>
 
                       </div> 
-                      
-                       
                   
                            {
                             
@@ -237,7 +229,6 @@ return(
                          
                           { (!IsClick)?(
                       <>
-
                          <div className='flex gap-10 mt-10'>
                         <button className='flex gap-2 items-center bg-green-100 p-3 rounded-lg' onClick={()=>{
                           acceptMeeting(info.id);

@@ -24,7 +24,6 @@ export const LoginPage: React.FC = () => {
     try {
       await login(email, password, role);
       // Redirect based on user role
-      // navigate(role === 'entrepreneur' ? '/OtpPage' : '/OtpPage');
           navigate('/OtpPage');
 
     } catch (err) {

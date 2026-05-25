@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Menu, X, Bell, MessageCircle, User, LogOut, Building2, CircleDollarSign } from 'lucide-react';
+import { Menu, X, Bell, MessageCircle, User, LogOut, Building2, CircleDollarSign, FileText, Settings, HelpCircle, Calendar,Video,Upload,Wallet} from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { Avatar } from '../ui/Avatar';
 import { Button } from '../ui/Button';
@@ -44,6 +44,27 @@ export const Navbar: React.FC = () => {
       icon: <Bell size={18} />,
       text: 'Notifications',
       path: user ? '/notifications' : '/login',
+    },
+    {
+      icon: <Calendar size={18}/>,
+      text: 'Meeting Calendar',
+      path: '/calendar',
+    },
+    {
+      icon: <Video size={18}/>,
+      text: 'Video Call',
+      path: '/meetingRoom',
+
+    },
+    {
+      icon: <Upload size={18}/>,
+      text: 'Document Chamber',
+      path: '/documentChamber',
+    },
+    {
+       icon: <Wallet size={18}/>,
+      text: 'Payment',
+      path: '/payments ',
     },
     {
       icon: <User size={18} />,
